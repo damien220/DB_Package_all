@@ -70,12 +70,14 @@ with db.connect({"file": "my_app.db"}):
 ## Database-Specific Connection Parameters
 
 ### SQLite
+
 ```python
 db = get_database("sqlite")
 db.connect({"file": "database.db"})  # or ":memory:" for in-memory database
 ```
 
 ### PostgreSQL
+
 ```python
 db = get_database("postgres")
 db.connect({
@@ -88,6 +90,7 @@ db.connect({
 ```
 
 ### MySQL
+
 ```python
 db = get_database("mysql")
 db.connect({
@@ -100,6 +103,7 @@ db.connect({
 ```
 
 ### MongoDB
+
 ```python
 db = get_database("mongodb")
 db.connect({
@@ -110,6 +114,7 @@ db.connect({
 ```
 
 ### Redis
+
 ```python
 db = get_database("redis")
 db.connect({
@@ -144,6 +149,7 @@ with db.connect(connection_params):
 ```
 
 **Note**: Transaction support varies by database:
+
 - **SQLite, PostgreSQL, MySQL**: Full ACID transaction support
 - **MongoDB**: Requires replica set or sharded cluster
 - **Redis**: Limited transaction support; use pipelines for atomic operations
@@ -187,7 +193,6 @@ This architecture makes the package highly maintainable and extensible.
 - **[DB_Strategy.md](DB_Strategy.md)** - Original design strategy and architectural decisions
 - **[factory.md](factory.md)** - Detailed explanation of the factory pattern implementation
 - **[tests/TESTING_GUIDE.md](tests/TESTING_GUIDE.md)** - Guide for running and writing tests
-- **[CLAUDE.md](CLAUDE.md)** - Development guide for contributors
 
 ## Running Tests
 
